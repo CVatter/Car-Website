@@ -1,0 +1,7 @@
+year=2025
+make=Toyota
+model=Camry
+mileage=25000
+transmission=Automatic
+drive=FWD
+price=28995

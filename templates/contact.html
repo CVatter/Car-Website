@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Contact Us | Piedmont Auto Services &amp; Sales
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="logo">
+            PIEDMONT AUTO SERVICES &amp; SALES
+        </div>
+
+
+        <div class="page-title">
+            Inquiries / Contact Us
+        </div>
+
+
+        <div class="menu-container">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+            >
+                MENU
+
+                <span class="arrow">
+                    ▼
+                </span>
+
+            </button>
+
+
+            <nav
+                class="dropdown-menu"
+                id="dropdownMenu"
+            >
+
+                <a href="{{ url_for('about') }}">
+                    About Us
+                </a>
+
+                <a href="{{ url_for('services') }}">
+                    Services
+                </a>
+
+                <a href="{{ url_for('vehicles') }}">
+                    Vehicles
+                </a>
+
+                <a href="{{ url_for('contact') }}">
+                    Inquiries / Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Background Image -->
+
+    <section class="page-banner_3">
+    </section>
+
+
+    <!-- Divider -->
+
+    <hr style="width: 100%; border: 0; border-top: 4px solid #2596be; margin: 40px auto;">
+
+    <!-- Contact Information -->
+
+    <main>
+
+        <section class="page-content">
+
+            <h2>
+                Contact Us
+            </h2>
+
+
+            <div class="contact-container">
+
+
+                <!-- Left: Contact Information -->
+
+                <div class="contact-info">
+
+
+                    <div class="contact-item">
+
+                        <h1>
+                            Address
+                        </h1>
+
+                        <p>
+                            1137 Goldsmith Rd<br>
+                            Stone Mountain, GA 30083
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <h1>
+                            Hours of Business
+                        </h1>
+
+                        <p>
+                            Monday – Friday: 9:00 AM – 5:00 PM<br>
+                            Saturday - Sunday: Closed
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <h1>
+                            Phone
+                        </h1>
+
+                        <p>
+                            (404) 625-9988
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- Right: Business Information -->
+
+                <div class="business-info">
+
+                    <h2>
+                        Business Information
+                    </h2>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Accessibility
+                        </h3>
+
+                        <p>
+                            ✓ Wheelchair accessible entrance
+                        </p>
+
+                        <p>
+                            ✓ Wheelchair accessible parking lot
+                        </p>
+
+                        <p>
+                            ✓ Wheelchair accessible restroom
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Service Options
+                        </h3>
+
+                        <p>
+                            ✓ Onsite services
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Offerings
+                        </h3>
+
+                        <p>
+                            ✓ Oil change
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Amenities
+                        </h3>
+
+                        <p>
+                            ✓ Gender-neutral restroom
+                        </p>
+
+                        <p>
+                            ✓ Mechanic
+                        </p>
+
+                        <p>
+                            ✓ Restroom
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Crowd
+                        </h3>
+
+                        <p>
+                            ✓ LGBTQ+ friendly
+                        </p>
+
+                        <p>
+                            ✓ Transgender safe space
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Payments
+                        </h3>
+
+                        <p>
+                            ✓ Credit cards
+                        </p>
+
+                        <p>
+                            ✓ Debit cards
+                        </p>
+
+                        <p>
+                            ✓ NFC mobile payments
+                        </p>
+
+                    </div>
+
+
+                    <div class="info-category">
+
+                        <h3>
+                            Parking
+                        </h3>
+
+                        <p>
+                            ✓ On-site parking
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+    ></script>
+
+</body>
+
+</html>

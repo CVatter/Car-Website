@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Piedmont Auto Services & Sales</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            PIEDMONT AUTO SERVICES &amp; SALES
+        </div>
+
+        <div class="page-title"> About Us </div>
+
+        <div class="menu-container">
+
+            <button class="menu-button" id="menuButton">
+                MENU
+                <span class="arrow">▼</span>
+            </button>
+
+
+            <nav class="dropdown-menu" id="dropdownMenu">
+
+                <a href="{{ url_for('about') }}">About Us</a>
+
+                <a href="{{ url_for('services') }}">Services</a>
+
+                <a href="{{ url_for('vehicles') }}">Vehicles</a>
+
+                <a href="{{ url_for('contact') }}">Inquiries / Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <section class="page-banner_3">
+    </section>
+
+    <hr style="width: 100%; border: 0; border-top: 4px solid #2596be; margin: 40px auto;">
+
+    <!-- About Us -->
+    <main>
+
+        <section class="page-content">
+
+            <h2>About Us</h2>
+
+            <p class="center-text">
+                Welcome to Piedmont Auto Services &amp; Sales.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Services | Piedmont Auto Services &amp; Sales
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="logo">
+            PIEDMONT AUTO SERVICES &amp; SALES
+        </div>
+
+
+        <div class="page-title">
+            Services
+        </div>
+
+
+        <div class="menu-container">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+            >
+                MENU
+
+                <span class="arrow">
+                    ▼
+                </span>
+
+            </button>
+
+
+            <nav
+                class="dropdown-menu"
+                id="dropdownMenu"
+            >
+
+                <a href="{{ url_for('about') }}">
+                    About Us
+                </a>
+
+                <a href="{{ url_for('services') }}">
+                    Services
+                </a>
+
+                <a href="{{ url_for('vehicles') }}">
+                    Vehicles
+                </a>
+
+                <a href="{{ url_for('contact') }}">
+                    Inquiries / Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Background Image -->
+
+    <section class="page-banner_1">
+    </section>
+
+
+    <!-- Divider -->
+
+    <hr style="width: 100%; border: 0; border-top: 4px solid #2596be; margin: 40px auto;">
+
+
+
+    <!-- Services -->
+
+    <main>
+
+        <section class="page-content">
+
+            <h2>
+                Our Services
+            </h2>
+
+            <p class="center-text">
+                We offer a variety of automotive services to help
+                keep your vehicle safe, reliable, and running smoothly.
+            </p>
+
+            <br>
+
+            <div class="services-grid">
+
+
+                <!-- Service 1 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Oil Changes
+                    </h3>
+
+                    <p>
+                        Regular oil changes help keep your engine
+                        properly lubricated and running efficiently.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 2 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Brake Service
+                    </h3>
+
+                    <p>
+                        Brake inspections, repairs, and replacements
+                        to help keep your vehicle stopping safely.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 3 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Tire Services
+                    </h3>
+
+                    <p>
+                        Tire inspections, rotations, replacements,
+                        and other services to help maintain proper
+                        handling and safety.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 4 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Battery Service
+                    </h3>
+
+                    <p>
+                        Battery testing, replacement, and related
+                        electrical services to help ensure reliable
+                        vehicle starting.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 5 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Engine Diagnostics
+                    </h3>
+
+                    <p>
+                        Diagnostic services to identify potential
+                        engine and vehicle performance issues.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 6 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        General Maintenance
+                    </h3>
+
+                    <p>
+                        Routine vehicle maintenance and inspections
+                        designed to keep your vehicle operating reliably.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+                <!-- Service 7 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Air Conditioning Service
+                    </h3>
+
+                    <p>
+                        Inspection and service of your vehicle's
+                        heating and air conditioning system.
+                    </p>
+
+                    <br>
+
+                </div>
+
+
+                <!-- Service 8 -->
+
+                <div class="service-card">
+
+                    <h3>
+                        Vehicle Inspection
+                    </h3>
+
+                    <p>
+                        General vehicle inspections to identify
+                        maintenance needs and potential problems.
+                    </p>
+
+                    <br>
+                    <br>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+    ></script>
+
+</body>
+
+</html>

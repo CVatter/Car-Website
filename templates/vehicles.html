@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Vehicles | Piedmont Auto Services &amp; Sales
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            PIEDMONT AUTO SERVICES &amp; SALES
+        </div>
+
+        <div class="page-title"> Vehicles </div>
+
+        <div class="menu-container">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+            >
+                MENU
+
+                <span class="arrow">
+                    ▼
+                </span>
+
+            </button>
+
+
+            <nav
+                class="dropdown-menu"
+                id="dropdownMenu"
+            >
+
+                <a href="{{ url_for('about') }}">
+                    About Us
+                </a>
+
+                <a href="{{ url_for('services') }}">
+                    Services
+                </a>
+
+                <a href="{{ url_for('vehicles') }}">
+                    Vehicles
+                </a>
+
+                <a href="{{ url_for('contact') }}">
+                    Inquiries / Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <section class="page-banner_2">
+    </section>
+
+    <hr style="width: 100%; border: 0; border-top: 4px solid #2596be; margin: 40px auto;">
+
+    <main>
+
+        <section class="page-content">
+
+            <h2>
+                Vehicles
+            </h2>
+
+
+            <section class="vehicles">
+
+                <div class="vehicle-grid">
+
+                    {% for car in cars %}
+
+                        <div class="vehicle-card">
+
+                            <img
+                                src="{{ car.image }}"
+                                alt="{{ car.year }} {{ car.make }} {{ car.model }}"
+                            >
+
+
+                            <div class="vehicle-info">
+
+                                <h2>
+                                    {{ car.year }}
+                                    {{ car.make }}
+                                    {{ car.model }}
+                                </h2>
+
+
+                                <p>
+                                    {{ car.mileage }} miles
+                                </p>
+
+
+                                <p>
+                                    {{ car.transmission }}
+                                    •
+                                    {{ car.drive }}
+                                </p>
+
+
+                                <h3>
+                                    ${{ "{:,.0f}".format(car.price|float) }}
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+                    {% else %}
+
+                        <p>
+                            No vehicles are currently available.
+                        </p>
+
+                    {% endfor %}
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+    ></script>
+
+</body>
+
+</html>
